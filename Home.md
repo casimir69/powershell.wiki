@@ -1,8 +1,6 @@
 Welcome to the powershell wiki!
-
- - Wiki Powershell
+- Wiki Powershell  
 Retrouver des scripts publiques avec les liens
-
- - Fonctions Powershell
+- Fonctions Powershell  
 Retrouver des commandes toutes faites pour différents besoins
 

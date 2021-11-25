@@ -6,3 +6,5 @@ https://github.com/zjorz/Public-AD-Scripts/blob/master/Reset-KrbTgt-Password-For
 Port-Test.ps1  
 https://jorgequestforknowledge.wordpress.com/2019/10/14/testing-tcp-ports-through-your-firewall/  
 https://github.com/zjorz/Public-Windows-Scripts/commit/a7ba8147534accdfb24b6b6636d083e06dd6e322
+# Health Check Active Directory
+https://www.zubairalexander.com/blog/powershell-script-to-monitor-active-directory-health/
